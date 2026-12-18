@@ -1,7 +1,7 @@
 # Privacy Policy: TuTicketSite plugin and connector
 
-> DRAFT. Items marked [TODO] must be completed and reviewed by TuTicketSite before
-> this is submitted to the directory.
+> DRAFT. Items marked [TODO] must be completed by TuTicketSite before this is
+> submitted to the directory.
 
 This policy covers the TuTicketSite plugin for Claude and the TuTicketSite
 connector (the MCP server at `https://api.tuticketsite.com/mcp`). It does not
@@ -11,7 +11,7 @@ privacy policy on tuticketsite.com once it exists.]
 ## Who operates the connector
 
 TuTicketSite. [TODO: legal name and address of the company.]
-Contact for privacy questions: [TODO: privacy contact email].
+Contact for privacy questions: admin@tuticketsite.com
 
 ## What the connector accesses
 
@@ -23,32 +23,41 @@ events, tickets, orders, buyers' names and emails, bookings, and sales.
 
 You sign in with your TuTicketSite account through an OAuth flow. The plugin does
 not ask for, store or see your password. The connector receives only a signed
-access token that lasts about one hour. You can revoke access at any time by
-removing the connector from Claude or ChatGPT.
+access token that lasts about one hour. [TODO: confirm the token lifetime.] You
+can revoke access at any time by removing the connector from Claude or ChatGPT.
 
 ## What is logged
 
 The connector writes one log line per tool call. It records the tool name, the
 result status, your user identifier, the site identifier and a request identifier.
-It does not record the arguments of the call. [TODO: confirm this matches the
-production configuration before publishing.]
+It does not record the arguments of the call, because they can contain personal
+data. Our logging code does not write secrets, tokens, passwords or request
+bodies.
 
-## Where the data is processed
+## Who processes the data
 
-TuTicketSite runs the connector on Cloudflare Workers and stores data in Neon
-(Postgres). Payments are handled by Mercado Pago; the connector can read sales and
-settlements but cannot move money. [TODO: confirm the list of processors and any
-others, such as email delivery providers.]
+- **Cloudflare**: runs the connector and the TuTicketSite API.
+- **Neon**: stores the account and site data in a Postgres database, and handles
+  sign-in.
+- **Resend**: sends the ticket emails to buyers, with the buyer's name and email.
+- **Mercado Pago**: handles ticket and product payments. The connector can read
+  sales and settlements but cannot move money.
+- **Sentry**: receives error reports to fix bugs. Personal-data collection is
+  turned off in the configuration.
+
+[TODO: confirm there are no other processors.]
 
 ## Retention
 
-[TODO: how long log lines and access tokens are kept.]
+[TODO: how long log lines, error reports and access tokens are kept.]
 
 ## Your choices
 
 - Remove the connector in Claude or ChatGPT to stop all access.
 - Delete data through TuTicketSite as you would from the dashboard; Claude asks you
   to confirm before deleting.
+- Ask us what data we hold about you, or ask us to delete it, at
+  admin@tuticketsite.com.
 
 ## Changes
 
