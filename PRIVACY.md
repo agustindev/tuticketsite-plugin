@@ -45,8 +45,6 @@ bodies.
 - **Sentry**: receives error reports to fix bugs. Personal-data collection is
   turned off in the configuration.
 
-[TODO: confirm there are no other processors.]
-
 ## Retention
 
 [TODO: how long log lines, error reports and access tokens are kept.]
