@@ -25,8 +25,7 @@ words so you know what Claude can do in your name before you install it.
 - **Publish**: publish, pause, resume or restart your site page, and restore an
   earlier version of it. Publishing changes what visitors see on your public
   site, so Claude confirms it with you in the chat first.
-- **Send**: resend the ticket email for an order to its buyer, and send Pro plan
-  invitations to join your Pro plan.
+- **Send**: resend the ticket email for an order to its buyer.
 - **Change access**: give or remove team members' roles, and create, edit or
   delete roles and permissions. This changes what other people on your team can
   do in your account.
@@ -61,5 +60,6 @@ account (Settings > Account > Claude and ChatGPT), then sign in when asked.
 
 ## Links
 
+- Terms: https://tuticketsite.com/terminos
 - Help: https://tuticketsite.com/helpcenter/conectar-claude-o-chatgpt
-- Support: https://tuticketsite.com
+- Site: https://tuticketsite.com
