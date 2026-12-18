@@ -1,12 +1,7 @@
 # Privacy Policy: TuTicketSite plugin and connector
 
-> DRAFT. Items marked [TODO] must be completed by TuTicketSite before this is
-> submitted to the directory.
-
 This policy covers the TuTicketSite plugin for Claude and the TuTicketSite
-connector (the MCP server at `https://api.tuticketsite.com/mcp`). It does not
-replace the privacy policy of TuTicketSite itself. [TODO: link to the TuTicketSite
-privacy policy on tuticketsite.com once it exists.]
+connector (the MCP server at `https://api.tuticketsite.com/mcp`).
 
 ## Who operates the connector
 
@@ -22,9 +17,10 @@ events, tickets, orders, buyers' names and emails, bookings, and sales.
 ## Signing in
 
 You sign in with your TuTicketSite account through an OAuth flow. The plugin does
-not ask for, store or see your password. The connector receives only a signed
-access token that lasts about one hour. [TODO: confirm the token lifetime.] You
-can revoke access at any time by removing the connector from Claude or ChatGPT.
+not ask for, store or see your password. The connector receives only a short-lived
+access token issued by our sign-in provider, Neon Auth (see
+https://neon.com/docs/auth/guides/plugins/jwt for how those tokens work). You can
+revoke access at any time by removing the connector from Claude or ChatGPT.
 
 ## What is logged
 
@@ -48,9 +44,14 @@ bodies.
 ## Retention
 
 - **Connector and API logs** (Cloudflare Workers Logs): kept for up to 7 days.
-- **Error reports** (Sentry): [TODO: retention period].
-- **Access tokens**: expire about one hour after they are issued.
-- **Account and site data** (Neon): kept while the account exists. [TODO: retention after account deletion, and backups.]
+- **Error reports** (Sentry): kept according to Sentry's data retention periods
+  (https://docs.sentry.io/security-legal-pii/security/data-retention-periods/).
+- **Account and site data** (Neon): kept while the account exists. Database backups
+  and history follow Neon's backup policy
+  (https://neon.com/docs/introduction/backups).
+- **Access tokens**: short-lived, as described under "Signing in".
+
+To ask for deletion of your account data, write to admin@tuticketsite.com.
 
 ## Your choices
 
