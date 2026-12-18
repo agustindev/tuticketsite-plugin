@@ -61,5 +61,7 @@ account (Settings > Account > Claude and ChatGPT), then sign in when asked.
 ## Links
 
 - Terms: https://tuticketsite.com/terminos
+- Privacy: [PRIVACY.md](PRIVACY.md)
+- Support: [SUPPORT.md](SUPPORT.md)
 - Help: https://tuticketsite.com/helpcenter/conectar-claude-o-chatgpt
 - Site: https://tuticketsite.com
