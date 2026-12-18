@@ -18,7 +18,9 @@ words so you know what Claude can do in your name before you install it.
 - **Read**: your events, tickets, orders and buyers, store products, bookings,
   seat maps, sales and settlements, and your site page.
 - **Create and edit**: events, tickets, store products, bookable classes and
-  spaces, seat maps, and your site page draft.
+  spaces, seat maps, your site page draft, and bookings you load by hand (for
+  example, a phone booking). Loading a booking checks availability, as it does
+  for your public buyers.
 - **Delete**: events, products, bookable items, seat maps, and your custom
   domain. A deletion is not undone from Claude, so Claude asks you to confirm
   before it deletes anything.
