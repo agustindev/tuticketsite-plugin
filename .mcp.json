@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tuticketsite": {
+      "type": "http",
+      "url": "https://api.tuticketsite.com/mcp"
+    }
+  }
+}

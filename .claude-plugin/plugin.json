@@ -1,0 +1,19 @@
+{
+  "name": "tuticketsite",
+  "displayName": "TuTicketSite",
+  "version": "1.0.0",
+  "description": "Run your TuTicketSite account from Claude: events, tickets, store, bookings, check-ins and your site page. Claude can read and edit your data, delete items, publish your site, resend tickets and change team access. It cannot charge you, change your plan or your payment settings.",
+  "author": {
+    "name": "TuTicketSite",
+    "url": "https://tuticketsite.com"
+  },
+  "homepage": "https://tuticketsite.com",
+  "keywords": [
+    "tickets",
+    "events",
+    "ticketing",
+    "store",
+    "bookings",
+    "mcp"
+  ]
+}
