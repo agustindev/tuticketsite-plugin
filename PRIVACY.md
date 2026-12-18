@@ -10,7 +10,7 @@ privacy policy on tuticketsite.com once it exists.]
 
 ## Who operates the connector
 
-TuTicketSite. [TODO: legal name and address of the company.]
+Agustin Gandara, for TuTicketSite.
 Contact for privacy questions: admin@tuticketsite.com
 
 ## What the connector accesses
