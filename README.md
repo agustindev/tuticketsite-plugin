@@ -16,19 +16,16 @@ The connector's tools can do the following. Each group is described in plain
 words so you know what Claude can do in your name before you install it.
 
 - **Read**: your events, tickets, orders and buyers, store products, bookings,
-  seat maps, sales and settlements, team members and roles, and your site page.
+  seat maps, sales and settlements, and your site page.
 - **Create and edit**: events, tickets, store products, bookable classes and
-  spaces, seat maps, team roles and permissions, and your site page draft.
-- **Delete**: events, products, bookable items, seat maps, roles and
-  permissions, and your custom domain. A deletion is not undone from Claude, so
-  Claude asks you to confirm before it deletes anything.
+  spaces, seat maps, and your site page draft.
+- **Delete**: events, products, bookable items, seat maps, and your custom
+  domain. A deletion is not undone from Claude, so Claude asks you to confirm
+  before it deletes anything.
 - **Publish**: publish, pause, resume or restart your site page, and restore an
   earlier version of it. Publishing changes what visitors see on your public
   site, so Claude confirms it with you in the chat first.
 - **Send**: resend the ticket email for an order to its buyer.
-- **Change access**: give or remove team members' roles, and create, edit or
-  delete roles and permissions. This changes what other people on your team can
-  do in your account.
 - **Cancel and mark**: cancel a booking, check attendees in to an event, and
   mark an order as delivered. These affect buyers and attendees.
 
@@ -39,6 +36,9 @@ words so you know what Claude can do in your name before you install it.
 - Create a new site (you accept the terms in the dashboard) or delete your
   account.
 - Buy tickets, download receipts, or upload photos.
+- Manage team members, roles or permissions. Those are done in the TuTicketSite
+  dashboard.
+- Administer the TuTicketSite platform itself.
 
 Payments are read-only through the connector: Claude can see your sales and
 settlements, but cannot move money.
