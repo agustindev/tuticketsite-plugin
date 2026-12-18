@@ -47,7 +47,10 @@ bodies.
 
 ## Retention
 
-[TODO: how long log lines, error reports and access tokens are kept.]
+- **Connector and API logs** (Cloudflare Workers Logs): kept for up to 7 days.
+- **Error reports** (Sentry): [TODO: retention period].
+- **Access tokens**: expire about one hour after they are issued.
+- **Account and site data** (Neon): kept while the account exists. [TODO: retention after account deletion, and backups.]
 
 ## Your choices
 
