@@ -7,6 +7,7 @@
     "name": "TuTicketSite",
     "url": "https://tuticketsite.com"
   },
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://tuticketsite.com",
   "termsOfServiceUrl": "https://tuticketsite.com/terminos",
   "privacyPolicyUrl": "https://tuticketsite.com/privacy",
