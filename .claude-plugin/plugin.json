@@ -1,7 +1,7 @@
 {
   "name": "tuticketsite",
   "displayName": "TuTicketSite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your TuTicketSite account from Claude: events, tickets, store, bookings, check-ins and your site page. Claude can read and edit your data, delete items, publish your site, and resend tickets. It cannot charge you, change your plan, your payment settings or your team's roles.",
   "author": {
     "name": "TuTicketSite",
